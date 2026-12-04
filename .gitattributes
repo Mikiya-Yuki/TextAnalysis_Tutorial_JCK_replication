@@ -1,0 +1,5 @@
+# data files: keep them byte for byte (their SHA-256 is in data/SHA256SUMS),
+# so git never converts their line endings or encoding
+data/** -text
+# shell scripts keep LF line endings, also when checked out on Windows
+*.sh text eol=lf

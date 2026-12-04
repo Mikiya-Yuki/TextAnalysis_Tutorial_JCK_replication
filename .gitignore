@@ -1,0 +1,14 @@
+# environments (recreated by `uv sync --frozen` and `renv::restore()`)
+.venv/
+renv/library/
+renv/staging/
+renv/local/
+renv/python/
+# generated results
+output/
+# caches
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
