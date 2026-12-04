@@ -350,7 +350,7 @@ source env.sh
 
 刊行年、巻、号、ページ、DOI は、刊行されてから書く（TODO（著者））。
 
-このパッケージ：御器谷裕樹、于海春、林載桓、伊藤亜聖「『日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践』のリプリケーションパッケージ」、GitHub、<https://github.com/Mikiya-Yuki/TextAnalysis_Tutorial_JCK_replication>。版（タグ）は、公開するときに書く（TODO（著者））。
+このパッケージ：御器谷裕樹、于海春、林載桓、伊藤亜聖「『日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践』のリプリケーションパッケージ」、v1.0.0、GitHub、<https://github.com/Mikiya-Yuki/TextAnalysis_Tutorial_JCK_replication>。
 
 ## 参考文献
 

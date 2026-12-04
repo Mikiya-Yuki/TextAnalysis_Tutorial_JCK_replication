@@ -350,7 +350,7 @@ Paper:
 
 The year, volume, issue, pages and DOI will be added once the paper is published (TODO (authors)).
 
-This package: Mikiya, Yuki, Yu, Haichun, Lim, Jaehwan and Ito, Asei, "Replication package for 「日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践」", GitHub, <https://github.com/Mikiya-Yuki/TextAnalysis_Tutorial_JCK_replication>. The version (tag) will be added when the package is published (TODO (authors)).
+This package: Mikiya, Yuki, Yu, Haichun, Lim, Jaehwan and Ito, Asei, "Replication package for 「日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践」", v1.0.0, GitHub, <https://github.com/Mikiya-Yuki/TextAnalysis_Tutorial_JCK_replication>.
 
 ## References
 
