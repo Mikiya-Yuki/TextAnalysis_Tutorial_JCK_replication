@@ -1,0 +1,41 @@
+key,label,paper_location,paper,decimals
+cn.corpus.n_articles,中国語コーパスの記事数,"第Ⅱ章2節 第3段落「記事名に「共产」（共産）を含む1,482件の記事を抽出した」",1482,0
+cn.lda.num_topics,LDAのトピック数,第Ⅱ章2節 第4段落「8個のトピックを抽出した」「トピック数8を採用した」、表1,8,0
+cn.coherence.k_min,Coherenceを比べたトピック数の最小（計算したのは4、6、8、10、12、15）,第Ⅱ章2節 第4段落「トピック数4から15において」,4,0
+cn.coherence.k_max,Coherenceを比べたトピック数の最大,第Ⅱ章2節 第4段落「トピック数4から15において」,15,0
+cn.coherence.cv_min,Coherence（c_v）の最小値（トピック数4〜15の6通りのうち）,第Ⅱ章2節 第4段落「0.53〜0.58」,0.53,2
+cn.coherence.cv_max,Coherence（c_v）の最大値（トピック数4〜15の6通りのうち）,第Ⅱ章2節 第4段落「0.53〜0.58」,0.58,2
+cn.coherence.cv_k4,トピック数4のCoherence（c_v）（参考。論文に個別の値はない）,論文に記載なし,,
+cn.coherence.cv_k6,トピック数6のCoherence（c_v）（参考。論文に個別の値はない）,論文に記載なし,,
+cn.coherence.cv_k8,トピック数8のCoherence（c_v）（参考。論文に個別の値はない）,論文に記載なし,,
+cn.coherence.cv_k10,トピック数10のCoherence（c_v）（参考。論文に個別の値はない）,論文に記載なし,,
+cn.coherence.cv_k12,トピック数12のCoherence（c_v）（参考。論文に個別の値はない）,論文に記載なし,,
+cn.coherence.cv_k15,トピック数15のCoherence（c_v）（参考。論文に個別の値はない）,論文に記載なし,,
+cn.table1.topic1.words,表1 1. 党中央の会議と歴史 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 1行目「特徴語彙」,会議、中国共産党、主席、中央委員会、中央、中共中央、中共、委員、中央政治局、工作、決定、毛沢東、報告、採択、北京、総書記、全体会議、書記,
+cn.table1.topic2.words,表1 2. 地方の党組織と役職 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 2行目「特徴語彙」,中共、書記、中国共産党、委員会、成立、工作、省委員会、工作委員会、指導、特別委員会、県委員会、期間、担任、中共中央、上海、参加、歴任、加入,
+cn.table1.topic3.words,表1 3. 全国代表大会と代表者 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 3行目「特徴語彙」,中国共産党、代表、リスト、委員、選挙、チベット族、回族、中央規律検査委員会、中央委員会、中国、全国代表大会、満州族、選出、委員会、第十九回、大会、習近平、モンゴル族,
+cn.table1.topic4.words,表1 4. 地方の党、政府機関 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 4行目「特徴語彙」,委員会、書記、工作、中国共産党、弁公室、省委員会、機関、市委員会、機構、看板、中共、指導、党委員会、設置(される)、自治区、管理、中央、設置(する),
+cn.table1.topic5.words,表1 5. 青年組織と国際共産主義運動 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 5行目「特徴語彙」,青年、中国、コミンテルン、代表、中国共産党、大会、ベトナム共産党、中国共産主義青年団、工作、ベトナム、上海、成立、共産主義、会議、同盟、委員会、共青団、政治,
+cn.table1.topic6.words,表1 6. 共産主義の思想、理論と歴史 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 6行目「特徴語彙」,共産主義、当該党、政党、ソ連、社会主義、建立、革命、主義、成立、インド、中国、左翼、同盟、政治、マルクス・レーニン、国際、歴史、人民,
+cn.table1.topic7.words,表1 7. 軍および政府内の党組織 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 7行目「特徴語彙」,書記、主任、部長、政治委員、司令員、副司令員、党組、秘書長、主席、党委員会、党組書記、中国共産党、中央、国務院、中共中央、空軍、委員、成立,
+cn.table1.topic8.words,表1 8. 日本およびアジアの革命運動 の特徴語彙（上位18語の邦訳。「、」区切り）,表1 8行目「特徴語彙」,革命、日本、同盟、政府、共産主義者、中国、人民軍、ミャンマー、マラヤ、フィリピン、民族、タイ、ベトナム、開始、事件、建立、武装、成立,
+cn.wit.n_subjects,Word Intrusion Testで分析に用いた被験者数,付録2 第1段落「7人の中国語話者」、第2段落「Sは被験者の総数（本実験では7）」,7,0
+cn.wit.n_questions,Word Intrusion Testの問題数（評価したトピック数）,付録2 第2段落「全8トピックにおけるモデル精度の平均値」,8,0
+cn.wit.n_topic_words_per_list,各問に入れたトピックの語の数（回答フォームの設問文「与其他5个词语」から読む）,付録2 第1段落「出現確率上位5単語」,5,0
+cn.wit.n_words_per_list,各問の語の数（トピックの語5＋侵入者1）,付録2 第1段落「計6単語のリスト」,6,0
+cn.wit.random_expectation,ランダムに選んだときの正答率の期待値（1/6）,付録2 第2段落「ランダム選択の期待値（約0.167）」,0.167,3
+cn.wit.mean_precision,Word Intrusion TestのModel Precisionの全8問の平均,付録2 第2段落「平均値が0.839であった」「本分析の平均スコア（0.839）」,0.839,3
+cn.wit.precision_q1,Word Intrusion Test Q1のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q2,Word Intrusion Test Q2のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q3,Word Intrusion Test Q3のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q4,Word Intrusion Test Q4のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q5,Word Intrusion Test Q5のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q6,Word Intrusion Test Q6のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q7,Word Intrusion Test Q7のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.wit.precision_q8,Word Intrusion Test Q8のModel Precision（参考。論文に個別の値はない）,論文に記載なし,,
+cn.corpus.n_titles_with_keyword,コーパスのうち記事名に「共产」を含むページの数（転送ページを含む）,論文に記載なし（参考値。data/README.md §2）,,0
+cn.corpus.n_titles_without_keyword,コーパスのうち記事名に「共产」を含まない記事の数,論文に記載なし（参考値。data/README.md §2）,,0
+cn.corpus.n_titles_traditional_keyword,コーパスのうち記事名に繁体字の「共產」を含む記事の数,論文に記載なし（参考値。data/README.md §2）,,0
+cn.corpus.n_redirect_pages,コーパスのうち他の記事への転送ページ（本文は転送先の記事名のみ）の数,論文に記載なし（参考値。data/README.md §2）,,0
+cn.corpus.n_nonredirect_articles,コーパスのうち転送ページでない記事の数,論文に記載なし（参考値。data/README.md §2）,,0
+cn.corpus.n_nonredirect_titles_with_keyword,コーパスのうち転送ページでない記事で、記事名に「共产」を含むものの数,論文に記載なし（参考値。data/README.md §2）,,0
