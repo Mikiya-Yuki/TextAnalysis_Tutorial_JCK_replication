@@ -348,7 +348,7 @@ Paper:
 
 > Mikiya, Yuki, Yu, Haichun, Lim, Jaehwan and Ito, Asei, "Quantitative Text Analysis in Japanese, Chinese, and Korean: Applications and Practices in Area Studies" (「日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践」), *Ajia Kenkyu* (*Asian Studies*), forthcoming.
 
-This package: Mikiya, Yuki, Yu, Haichun, Lim, Jaehwan and Ito, Asei, "Replication package for 「日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践」", GitHub, <https://github.com/Mikiya-Yuki/TextAnalysis_Tutorial_JCK_replication>.
+This package: Mikiya, Yuki, Yu, Haichun, Lim, Jaehwan and Ito, Asei, "Replication package for 「日中韓言語を対象とした量的テキスト分析――地域研究への応用と実践」", v1.0.0, GitHub, <https://github.com/Mikiya-Yuki/TextAnalysis_Tutorial_JCK_replication>.
 
 ## References
 
